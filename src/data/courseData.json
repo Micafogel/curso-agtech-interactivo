@@ -1,0 +1,26 @@
+{
+  "title": "AgTech: El Futuro del Campo",
+  "slides": [
+    {
+      "id": 1,
+      "type": "intro",
+      "title": "Bienvenido a la Revolución Digital",
+      "content": "Descubrí cómo la telemetría está cambiando la cosecha en Coronel Suárez.",
+      "image": "/images/cosechadora-hero.jpg"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "title": "Sensores de Rendimiento",
+      "content": "Los sensores permiten medir el flujo de grano en tiempo real.",
+      "video": "/videos/sensores.mp4"
+    },
+    {
+      "id": 3,
+      "type": "quiz",
+      "question": "¿Qué tecnología permite el autoguiado?",
+      "options": ["Bluetooth", "GPS/GNSS", "Radio AM"],
+      "correct": 1
+    }
+  ]
+}
