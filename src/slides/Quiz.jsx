@@ -7,29 +7,29 @@ export const Quiz = ({ onPass }) => {
 
   const questions = [
     {
-      pregunta: "¿Cuál es el beneficio principal de la telemetría en el agro?",
-      opciones: ["Reducir el tamaño de las máquinas", "Obtener datos en tiempo real", "Eliminar el uso de semillas"],
-      correcta: 1
-    },
-    {
-      pregunta: "¿Qué tecnología se usa para mapear la variabilidad del suelo desde el aire?",
-      opciones: ["Sensores de humedad", "Drones con cámaras multiespectrales", "GPS de mano"],
-      correcta: 1
-    },
-    {
-      pregunta: "¿Qué significa VRT en agricultura de precisión?",
-      opciones: ["Variable Rate Technology", "Virtual Reality Training", "Visual Remote Tracking"],
+      pregunta: "¿Qué es la trazabilidad agrícola en las cadenas de suministro?",
+      opciones: ["La capacidad de rastrear el origen y el destino de los productos agrícolas a lo largo de toda la cadena de suministro.", "El uso exclusivo de maquinaria autónoma para la cosecha.", "Un método para aumentar la velocidad de transporte logístico."],
       correcta: 0
     },
     {
-      pregunta: "¿Cuál es el objetivo de la siembra variable?",
-      opciones: ["Sembrar siempre la misma cantidad", "Ajustar la densidad de semillas según el potencial del suelo", "Gastar más combustible"],
+      pregunta: "¿Cuáles son los tres pilares fundamentales para lograr una trazabilidad completa?",
+      opciones: ["Siembra, Cosecha y Distribución.", "Identidad, Historial y Localización.", "Precio, Calidad y Volumen."],
       correcta: 1
     },
     {
-      pregunta: "¿Qué herramienta es fundamental para el guiado automático de tractores?",
-      opciones: ["Brújula magnética", "GPS de alta precisión (RTK)", "Mapas de papel"],
-      correcta: 1
+      pregunta: "En un sistema de trazabilidad, ¿a qué nos referimos cuando hablamos de *Identidad*?",
+      opciones: ["Al nombre de la compañía que transporta los insumos.", "A la marca comercial con la que se empaca el producto en el supermercado.", "A las características, lotes y perfiles únicos que diferencian a un producto o cosecha en particular."],
+      correcta: 2
+    },
+    {
+      pregunta: "¿Qué significa *Historial* en el contexto de la trazabilidad agrícola?",
+      opciones: ["El registro de todas las etapas y procesos que ha atravesado un producto desde su origen hasta su destino final.", "La historia de la empresa que produce los insumos.", "El tiempo que tarda un producto en llegar al mercado."],                                                          
+      correcta: 0
+    },
+    { 
+      pregunta: "¿Por qué es importante la trazabilidad en la agricultura?",        
+      opciones: ["Permite a los consumidores conocer el origen de los productos y garantiza la seguridad alimentaria.", "Aumenta la velocidad de transporte logístico.", "Reduce el costo de producción agrícola."],
+      correcta: 0
     }
   ];
 

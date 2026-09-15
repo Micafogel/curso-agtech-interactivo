@@ -1,25 +1,24 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Gauge, Droplets, Database, CheckCircle, ChevronRight } from 'lucide-react';
+import { Cpu, ImageUp, Earth, CheckCircle, ChevronRight } from 'lucide-react';
 
 export const Slide5 = () => {
   const [selectedTopic, setSelectedTopic] = useState(null);
 
   const topics = [
  
-   { id: 's', title: "Sostenibilidad", icon: <Droplets size={24} />, color: "#5AE2F2", short: "Optimización de recursos", full: "Optimización de recursos para un impacto ambiental mínimo", bullets: ["Menor uso de agua", "Reducción de químicos"] },
-    { id: 'Eficiencia', title: "Eficiencia", icon: <Gauge size={24} />, color: "#48B037", short: "Reducción de costos", full: "Reducción de costos operativos y ahorro de insumos.", bullets: ["Menor consumo de combustible", "Ahorro 30% agua"] },
-    { id: 'Datos', title: "Datos", icon: <Database size={24} />, color: "#9C27F5", short: "Monitoreo semanal", full: "Toma de decisiones basadas en evidencia real, no en intuiciones", bullets: ["Mapas de biomasa", "Detección de plagas"] }
+   { id: 'Identidad', title: "Identidad", icon: <ImageUp size={24} />, color: "#5AE2F2", short: "registro único", full: "Registro único de cada lote, semilla o animal. Consiste en saber exactamente *qué es* y *de dónde viene* desde el punto inicial.", bullets: ["Registro único", "Tracing"] },
+    { id: 'Historial', title: "Historial", icon: <Cpu size={24} />, color: "#48B037", short: "Historial", full: "El *diario de vida* del producto. Incluye todos los tratamientos, insumos aplicados, fechas de siembra, cuidado y cosecha. ", bullets: ["Diario de vida", "Historial de tratamientos"] },
+    { id: 'Localización', title: "Localización", icon: <Earth size={24} />, color: "#9C27F5", short: "Localización", full: "Ubicación exacta de cada lote, semilla o animal en todo el proceso de producción.", bullets: ["Ubicación exacta", "Seguimiento en tiempo real"] }
   ];
 
   return (
     <div className="w-100 h-100 d-flex align-items-center justify-content-center p-2 p-md-3 bg-white overflow-hidden">
       <div className="container-fluid d-flex flex-column justify-content-center h-100" style={{ maxWidth: '1000px' }}>
         
-        {/* Encabezado adaptable */}
         <div className="text-center mb-2 mb-md-3">
-          <h2 className="fw-bold mb-1" style={{ fontSize: 'calc(1.1rem + 0.5vw)' }}>Pilares de la agricultura de precisión</h2>
-          <p className="text-muted small mb-0 d-none d-sm-block">Seleccioná una tecnología para profundizar.</p>
+          <h2 className="fw-bold mb-1" style={{ fontSize: 'calc(1.1rem + 0.5vw)' }}>¿Qué es la Trazabilidad? </h2>
+          <p className="text-muted small mb-0 d-none d-sm-block">Seleccioná un item para profundizar.</p>
         </div>
 
         {/* Grilla de Cards */}
@@ -53,7 +52,7 @@ export const Slide5 = () => {
           ))}
         </div>
 
-        {/* POP-UP (MODAL) RESPONSIVE */}
+    
         <AnimatePresence>
           {selectedTopic && (
             <motion.div

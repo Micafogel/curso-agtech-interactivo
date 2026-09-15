@@ -32,10 +32,10 @@ export const Slide1 = () => (
         }}
       >
         <h2 className="slide-title display-5 fw-bold mb-3 text-white">
-          Tecnologías en el Agro
+          Trazabilidad Agrícola:
         </h2>
         <p className="lead fs-3 mb-0 text-white-50">
-          La digitalización está transformando la forma en que cultivamos.
+           La conexion entre la tecnología y el campo.
         </p>
       </div>
     </div>
